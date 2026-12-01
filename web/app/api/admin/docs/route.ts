@@ -14,7 +14,7 @@ export async function GET(request: Request) {
       await listDocs({ query: params.get("q") ?? undefined, category: params.get("category") ?? undefined }),
     );
   } catch (err) {
-    console.error("[fmrp-web] /api/admin/docs GET failed:", err);
+    console.error("[samrp-web] /api/admin/docs GET failed:", err);
     return NextResponse.json({ ok: false, error: "internal_error" }, { status: 500 });
   }
 }
@@ -33,7 +33,7 @@ export async function POST(request: Request) {
     if (err instanceof DocValidationError) {
       return NextResponse.json({ ok: false, error: "invalid_payload", message: err.message }, { status: 400 });
     }
-    console.error("[fmrp-web] /api/admin/docs POST failed:", err);
+    console.error("[samrp-web] /api/admin/docs POST failed:", err);
     return NextResponse.json({ ok: false, error: "internal_error" }, { status: 500 });
   }
 }

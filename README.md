@@ -33,8 +33,8 @@ See each service's README for local setup and deployment.
 
 ```bash
 pnpm install
-pnpm --filter fmrp-web dev          # terminal 1
-pnpm --filter fmrp-discord-bot dev  # terminal 2 (optional, needs a Discord bot + game MySQL)
+pnpm --filter samrp-web dev          # terminal 1
+pnpm --filter samrp-discord-bot dev  # terminal 2 (optional, needs a Discord bot + game MySQL)
 ```
 
 Each service needs its own `.env`/`.env.local` — copy `.env.example` in

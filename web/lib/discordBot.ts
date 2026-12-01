@@ -37,9 +37,9 @@ export async function emitRecruitmentBotEvent(
       body: JSON.stringify(payload),
     });
     if (!response.ok) {
-      console.warn(`[fmrp-web] Discord bot rejected ${event} notification: HTTP ${response.status}`);
+      console.warn(`[samrp-web] Discord bot rejected ${event} notification: HTTP ${response.status}`);
     }
   } catch (err) {
-    console.warn(`[fmrp-web] failed to notify Discord bot for ${event}:`, err);
+    console.warn(`[samrp-web] failed to notify Discord bot for ${event}:`, err);
   }
 }

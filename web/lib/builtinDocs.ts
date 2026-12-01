@@ -85,7 +85,7 @@ ${permissionTable}
 
 \`\`\`bash
 pnpm install
-pnpm --filter fmrp-web dev
+pnpm --filter samrp-web dev
 \`\`\`
 
 With \`DEV_BYPASS_AUTH\` unset, every page renders as a fake signed-in admin and developer, with no database or Discord app needed. Pages that read the database show an error or fall back where they can.
@@ -95,7 +95,7 @@ For the real flow, copy \`web/.env.example\` to \`web/.env.local\`, set \`DEV_BY
 ## Database changes
 
 1. Edit \`web/prisma/schema.prisma\`.
-2. \`pnpm --filter fmrp-web exec prisma migrate dev --name <change>\` creates the migration.
+2. \`pnpm --filter samrp-web exec prisma migrate dev --name <change>\` creates the migration.
 3. Commit the new folder under \`web/prisma/migrations/\`.
 4. After deploying, run \`prisma migrate deploy\` against production. The **Dev Dashboard** lists which migrations the live database has applied.
 

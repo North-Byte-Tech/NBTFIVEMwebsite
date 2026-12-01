@@ -1,4 +1,4 @@
-# fmrp-discord-bot
+# samrp-discord-bot
 
 Standalone Node.js process (not a FiveM resource). Ported from the main SFOS
 repo (`SFRP_Core`)'s `services/discord-bot` into this website workspace, with
@@ -57,9 +57,9 @@ disable them. `DISCORD_LOG_CHANNEL_ID` only controls game audit embeds.
 6. Create the `discord_whitelist` table in the shared game database and
    install the FiveM whitelist resource that checks it on `playerConnecting`
    (not part of this repo).
-7. `pnpm install` (from repo root), then `pnpm --filter fmrp-discord-bot dev`
-   for local iteration, or `pnpm --filter fmrp-discord-bot build && pnpm
-   --filter fmrp-discord-bot start` to run compiled.
+7. `pnpm install` (from repo root), then `pnpm --filter samrp-discord-bot dev`
+   for local iteration, or `pnpm --filter samrp-discord-bot build && pnpm
+   --filter samrp-discord-bot start` to run compiled.
 
 Slash commands are registered automatically (guild-scoped) on every start.
 

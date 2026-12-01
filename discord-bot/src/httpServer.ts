@@ -33,7 +33,7 @@ export function startLogHttpServer(client: Client): void {
   });
 
   app.listen(config.bot.httpPort, () => {
-    console.log(`[fmrp-discord-bot] recruitment HTTP server listening on port ${config.bot.httpPort}`);
+    console.log(`[samrp-discord-bot] recruitment HTTP server listening on port ${config.bot.httpPort}`);
   });
 }
 

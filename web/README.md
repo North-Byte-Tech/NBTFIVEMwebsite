@@ -1,4 +1,4 @@
-# fmrp-web
+# samrp-web
 
 Next.js (App Router, TypeScript) community website — landing/rules,
 department information and recruitment, and an admin dashboard, all as one
@@ -57,7 +57,7 @@ can't submit applications. Set `AUTH_BYPASS_HOSTS=` (empty) to turn it off.
 ## Local setup
 
 1. Get a local Postgres running (e.g. `postgres.app`, Docker, or your
-   package manager) and create a database for this app, e.g. `fmrp_web`.
+   package manager) and create a database for this app, e.g. `samrp_web`.
 2. Create a Discord application at
    https://discord.com/developers/applications, OAuth2 tab: add redirect
    URI `http://localhost:3000/api/auth/callback/discord`, copy the Client
@@ -68,8 +68,8 @@ can't submit applications. Set `AUTH_BYPASS_HOSTS=` (empty) to turn it off.
    admin on first sign-in.
 4. `pnpm install` (from repo root) — this also runs `prisma generate`.
    Then create the database tables:
-   `pnpm --filter fmrp-web exec prisma migrate deploy`.
-5. `pnpm --filter fmrp-web dev` and open http://localhost:3000.
+   `pnpm --filter samrp-web exec prisma migrate deploy`.
+5. `pnpm --filter samrp-web dev` and open http://localhost:3000.
 
 For quick UI iteration without any of the above, set `DEV_BYPASS_AUTH`
 (unset/anything but `"false"` in non-production) - every page renders as a

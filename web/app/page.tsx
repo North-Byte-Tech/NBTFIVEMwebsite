@@ -19,42 +19,42 @@ const DEPARTMENT_ICONS: Record<DepartmentCode, typeof Shield> = {
 
 const COMMUNITY_PHOTOS = [
   {
-    src: "/fmrp-gallery-05.webp",
+    src: "/samrp-gallery-05.webp",
     alt: "Police and fire units coordinating at a multi-agency scene",
     caption: "A coordinated response",
   },
   {
-    src: "/fmrp-gallery-07.webp",
+    src: "/samrp-gallery-07.webp",
     alt: "Law enforcement officers standing with a police dog during a night shift",
     caption: "On patrol together",
   },
   {
-    src: "/fmrp-gallery-08.webp",
+    src: "/samrp-gallery-08.webp",
     alt: "A Metro Fire & Rescue vehicle at a rural response scene",
     caption: "Fire and rescue across the state",
   },
   {
-    src: "/fmrp-gallery-02.jpg",
+    src: "/samrp-gallery-02.jpg",
     alt: "A Metro-area police patrol vehicle responding on a rural highway",
     caption: "Keeping Metro moving",
   },
   {
-    src: "/fmrp-gallery-04.jpg",
+    src: "/samrp-gallery-04.jpg",
     alt: "Emergency services gathered at an industrial-site incident",
     caption: "Working across departments",
   },
   {
-    src: "/fmrp-gallery-01.webp",
+    src: "/samrp-gallery-01.webp",
     alt: "Fire chief and responder coordinating beside a marked response vehicle",
     caption: "Ready to respond",
   },
   {
-    src: "/fmrp-gallery-09.jpg",
+    src: "/samrp-gallery-09.jpg",
     alt: "Firefighters and law enforcement working together at an incident",
     caption: "One team, many roles",
   },
   {
-    src: "/fmrp-gallery-03.webp",
+    src: "/samrp-gallery-03.webp",
     alt: "Two residents meeting beside a vehicle in Metro",
     caption: "Life in Metro",
   },
@@ -68,7 +68,7 @@ export default async function HomePage() {
     <div className="-mt-8 space-y-20">
       <section className="hero-panel relative left-1/2 flex min-h-[560px] w-screen -translate-x-1/2 flex-col items-center justify-center gap-6 border-y border-line px-5 py-16 text-center sm:min-h-[68svh] sm:px-8">
         <Image
-          src="/fmrp-scene.webp"
+          src="/samrp-scene.webp"
           alt=""
           fill
           priority
@@ -141,7 +141,7 @@ export default async function HomePage() {
         </div>
         <div className="relative isolate aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
           <Image
-            src="/fmrp-gallery-04.jpg"
+            src="/samrp-gallery-04.jpg"
             alt="Law enforcement and fire crews gathered at a multi-agency response scene"
             fill
             sizes="(max-width: 1024px) 100vw, 45vw"

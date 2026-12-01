@@ -24,7 +24,7 @@ export async function PATCH(request: Request, { params }: { params: { id: string
     if (isNotFound(err)) {
       return NextResponse.json({ ok: false, error: "not_found" }, { status: 404 });
     }
-    console.error("[fmrp-web] /api/admin/docs/[id] PATCH failed:", err);
+    console.error("[samrp-web] /api/admin/docs/[id] PATCH failed:", err);
     return NextResponse.json({ ok: false, error: "internal_error" }, { status: 500 });
   }
 }
@@ -42,7 +42,7 @@ export async function DELETE(_request: Request, { params }: { params: { id: stri
     if (isNotFound(err)) {
       return NextResponse.json({ ok: false, error: "not_found" }, { status: 404 });
     }
-    console.error("[fmrp-web] /api/admin/docs/[id] DELETE failed:", err);
+    console.error("[samrp-web] /api/admin/docs/[id] DELETE failed:", err);
     return NextResponse.json({ ok: false, error: "internal_error" }, { status: 500 });
   }
 }

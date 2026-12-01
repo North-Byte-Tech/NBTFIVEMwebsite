@@ -10,7 +10,7 @@ import {
   type FormFieldDefinition,
 } from "@/lib/applicationTypes";
 
-const STORAGE_KEY = "fmrp-admin-form-builder";
+const STORAGE_KEY = "samrp-admin-form-builder";
 
 type FieldTemplate = {
   name: string;
@@ -59,7 +59,7 @@ export function FormBuilderEditor() {
 
   useEffect(() => {
     saveStoredApplicationTypes(types);
-    window.dispatchEvent(new Event("fmrp-form-builder-updated"));
+    window.dispatchEvent(new Event("samrp-form-builder-updated"));
   }, [types]);
 
   const selectedType = useMemo(

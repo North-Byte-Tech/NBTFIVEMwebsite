@@ -130,7 +130,7 @@ export async function listDocs(filters: { query?: string; category?: string } = 
       updatedAt: row.updatedAt.toISOString(),
     }));
   } catch (err) {
-    console.error("[fmrp-web] listDocs failed:", err);
+    console.error("[samrp-web] listDocs failed:", err);
     databaseAvailable = false;
   }
 

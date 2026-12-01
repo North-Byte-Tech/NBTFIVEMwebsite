@@ -70,11 +70,11 @@ function formatUptime(seconds: number): string {
 }
 
 const DEV_COMMANDS = [
-  { label: "Run the site locally", command: "pnpm --filter fmrp-web dev" },
-  { label: "Create a migration", command: "pnpm --filter fmrp-web exec prisma migrate dev --name <change>" },
-  { label: "Apply migrations (prod)", command: "pnpm --filter fmrp-web exec prisma migrate deploy" },
-  { label: "Browse the database", command: "pnpm --filter fmrp-web exec prisma studio" },
-  { label: "Run the Discord bot", command: "pnpm --filter fmrp-discord-bot dev" },
+  { label: "Run the site locally", command: "pnpm --filter samrp-web dev" },
+  { label: "Create a migration", command: "pnpm --filter samrp-web exec prisma migrate dev --name <change>" },
+  { label: "Apply migrations (prod)", command: "pnpm --filter samrp-web exec prisma migrate deploy" },
+  { label: "Browse the database", command: "pnpm --filter samrp-web exec prisma studio" },
+  { label: "Run the Discord bot", command: "pnpm --filter samrp-discord-bot dev" },
 ];
 
 export default async function DevDashboardPage() {

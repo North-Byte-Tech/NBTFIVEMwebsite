@@ -8,12 +8,12 @@ export interface DepartmentImage {
 }
 
 const LAW_ENFORCEMENT_IMAGE: DepartmentImage = {
-  src: "/fmrp-gallery-02.jpg",
+  src: "/samrp-gallery-02.jpg",
   alt: "A Metro-area police patrol vehicle responding on a rural highway",
 };
 
 const EMERGENCY_RESPONSE_IMAGE: DepartmentImage = {
-  src: "/fmrp-gallery-08.webp",
+  src: "/samrp-gallery-08.webp",
   alt: "A Metro Fire & Rescue vehicle at a rural response scene",
 };
 
@@ -23,17 +23,17 @@ export function getDepartmentImage(code: DepartmentCode): DepartmentImage {
       return LAW_ENFORCEMENT_IMAGE;
     case "DISPATCH":
       return {
-        src: "/fmrp-gallery-05.webp",
+        src: "/samrp-gallery-05.webp",
         alt: "Police and fire units coordinating at a multi-agency scene",
       };
     case "SAEMS":
       return {
-        src: "/fmrp-gallery-01.webp",
+        src: "/samrp-gallery-01.webp",
         alt: "Fire chief and responder coordinating beside a marked response vehicle",
       };
     case "CIV":
       return {
-        src: "/fmrp-gallery-03.webp",
+        src: "/samrp-gallery-03.webp",
         alt: "Two residents meeting beside a vehicle in Metro",
       };
     case "SAFD":
@@ -133,7 +133,9 @@ export const DEFAULT_DEPARTMENTS: DepartmentInfo[] = [
   },
 ];
 
-export const DEPARTMENTS_STORAGE_KEY = "fmrp-admin-departments";
+export const DEPARTMENTS_STORAGE_KEY = "samrp-admin-departments";
+// Pre-rebrand key; read as a fallback so saved department settings carry over.
+const LEGACY_DEPARTMENTS_STORAGE_KEY = "fmrp-admin-departments";
 
 export function getStoredDepartments(): DepartmentInfo[] {
   if (typeof window === "undefined") {
@@ -141,7 +143,9 @@ export function getStoredDepartments(): DepartmentInfo[] {
   }
 
   try {
-    const saved = window.localStorage.getItem(DEPARTMENTS_STORAGE_KEY);
+    const saved =
+      window.localStorage.getItem(DEPARTMENTS_STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_DEPARTMENTS_STORAGE_KEY);
     if (!saved) {
       return DEFAULT_DEPARTMENTS;
     }

@@ -194,7 +194,9 @@ export const DEFAULT_APPLICATION_FIELDS: Record<DepartmentCode, FormFieldDefinit
   ],
 };
 
-export const APPLICATION_TYPES_STORAGE_KEY = "fmrp-admin-form-builder";
+export const APPLICATION_TYPES_STORAGE_KEY = "samrp-admin-form-builder";
+// Pre-rebrand key; read as a fallback so saved form-builder settings carry over.
+const LEGACY_APPLICATION_TYPES_STORAGE_KEY = "fmrp-admin-form-builder";
 
 export const DEFAULT_APPLICATION_TYPES: ApplicationTypeDefinition[] = [
   {
@@ -245,7 +247,9 @@ export function getStoredApplicationTypes(): ApplicationTypeDefinition[] {
   }
 
   try {
-    const saved = window.localStorage.getItem(APPLICATION_TYPES_STORAGE_KEY);
+    const saved =
+      window.localStorage.getItem(APPLICATION_TYPES_STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_APPLICATION_TYPES_STORAGE_KEY);
     if (!saved) {
       return DEFAULT_APPLICATION_TYPES;
     }
